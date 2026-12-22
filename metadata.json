@@ -1,0 +1,6 @@
+{
+  "name": "Prompt Master 2.0",
+  "description": "AI prompt engineering studio to generate, improve, score, test, and organize prompts with Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
